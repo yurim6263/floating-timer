@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+desktop.ini
+.DS_Store
+Claude outputs/
